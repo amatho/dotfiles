@@ -20,11 +20,41 @@
   "hooks": {
     "PreToolUse": []
   },
-  "enabledPlugins": {},
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true
+  },
   "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "xhigh"
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
     }
   },
   "awaySummaryEnabled": false,
@@ -73,5 +103,6 @@
       "**Org-specific CLIs**: `jj` (Jujutsu — the preferred VCS front end; check for `.jj` before assuming git), `mill` (JVM builds), `mise` (toolchain pinning via `mise.toml`), `yarn` (frontend workspace), `tofu` (OpenTofu IaC), `kubectl`, `gh`, `docker`",
       "**Routine under `~/code/work/` prefix**: work checkouts live under `~/code/work/`"
     ]
-  }
+  },
+  "switchModelsOnFlag": true
 }
