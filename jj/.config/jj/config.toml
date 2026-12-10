@@ -19,6 +19,9 @@ diff-editor = "hunk"
 merge-editor = "vimdiff"
 conflict-marker-style = "git"
 
+[snapshot]
+auto-update-stale = true
+
 [merge-tools.hunk]
 program = "nvim"
 edit-args = ["-c", "DiffEditor $left $right $output"]
